@@ -1,0 +1,14 @@
+# Ignore everything by default
+*
+
+# Keep git metadata
+!.gitignore
+!.gitignore_global
+!.gitconfig
+
+# Keep the crypto-trading project
+!crypto-trading/
+crypto-trading/.venv/
+crypto-trading/__pycache__/
+crypto-trading/.env
+crypto-trading/data/historical/*.csv
