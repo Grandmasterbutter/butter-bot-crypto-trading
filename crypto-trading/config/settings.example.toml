@@ -1,0 +1,18 @@
+[kraken]
+base_url = "https://api.kraken.com"
+# public market data only for now
+
+[symbols]
+# Spot trading pairs we care about initially
+pairs = ["XBTUSD", "ETHUSD"]
+
+[risk]
+# Max fraction of notional per single position (simulation parameter)
+max_position_fraction = 0.05
+# Max daily loss fraction before shutting down (simulation parameter)
+max_daily_loss_fraction = 0.02
+
+[shadow_mode]
+# Candle timeframe (Kraken interval in minutes: 60 = 1h, 240 = 4h)
+interval_minutes = 60
+lookback_candles = 500

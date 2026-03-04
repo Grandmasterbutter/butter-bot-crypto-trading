@@ -6,8 +6,9 @@
 !.gitignore_global
 !.gitconfig
 
-# Keep the crypto-trading project
+# Keep the crypto-trading project and its contents
 !crypto-trading/
+!crypto-trading/**
 crypto-trading/.venv/
 crypto-trading/__pycache__/
 crypto-trading/.env
